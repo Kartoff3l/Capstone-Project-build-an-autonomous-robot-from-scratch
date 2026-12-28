@@ -7,8 +7,8 @@ A small simulation in which a delivery robot must get from a start S to a goal G
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo-url>
-cd <your-repo-folder>
+git clone <https://github.com/Kartoff3l/Capstone-Project-build-an-autonomous-robot-from-scratch.git>
+cd <Capstone-Project-build-an-autonomous-robot-from-scratch>
 ```
 ### 2. Create and activate a virtual environment
 - Windows(PowerShell):
@@ -25,7 +25,6 @@ source .venv/bin/activate
 ```Bash
 pip install -r requirements.txt
 ```
-*(Note: Replace `<your-repo-url>`, `<your-repo-folder>`, and `main.py` with your actual repo and entry file names.)*
 
 ### For checking if the pygame is installed
 ```uv run -m pygame```
