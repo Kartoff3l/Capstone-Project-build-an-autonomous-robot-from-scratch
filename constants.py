@@ -31,8 +31,21 @@ WORLD_LEFT_PX: Final[int] = 30
 MAP_LEFT_PX: Final[int] = 570
 MAP_TOP_PX: Final[int] = 70
 
+# define constants for robot's size & speed limits
+# L: distance between right_wheel--><---left wheel
 WHEEL_BASE_M: Final[float] = 0.30
+# l = L/2 (for future collision checks)
 ROBOT_RADIUS_M: Final[float] = 0.15
+# speed cap
 MAX_WHEEL_SPEED_MPS: Final[float] = 1.5
+# turn speed cap
 COMMAND_LINEAR_SPEED_MPS: Final[float] = 0.8
 COMMAND_ANGULAR_SPEED_RAD_S: Final[float] = 1.6
+# wheel radius
+WHEEL_RADIUS_M: Final[float] = 0.05
+
+MAX_WHEEL_ANGULAR_SPEED_RAD_S: Final[float] = MAX_WHEEL_SPEED_MPS / WHEEL_RADIUS_M
+
+ENCODER_TICKS_PER_REV: Final[int] = 360
+ENCODER_NOISE_STD_MPS: Final[float] = 0.05
+ENCODER_SEED: Final[int] = 123

@@ -95,6 +95,12 @@ def main(seed: int = DEFAULT_SEED) -> None:
             f"vL={robot.v_left:.2f}, vR={robot.v_right:.2f} m/s  |  "
             f"v={v_actual:.2f} m/s, w={w_actual:.2f} rad/s"
         )
+        odom_text = (
+            f"Odom: x={robot.odom_x:.2f}m, y={robot.odom_y:.2f}m, th={robot.odom_theta:.2f}rad  |  "
+            f"ticksL={robot.encoder_ticks_left:.0f}, ticksR={robot.encoder_ticks_right:.0f}"
+        )
+        
+        screen.blit(font.render(odom_text, True, (180, 60, 20)), (30, 470))
         legend = "Map: dark = occupied, gray = unknown, white = free"
         instructions = "Drive: W/A/S/D or Arrow keys | Close window to quit"
         screen.blit(font.render(telemetry, True, (20, 80, 160)), (30, 440))
